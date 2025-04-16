@@ -7,11 +7,11 @@ services:
       context: .
       dockerfile: Dockerfile
 
-    entrypoint: "/app/run_server.sh"
+    entrypoint: "./run_server.sh"
     ports:
       - "80:8000"
-    env_file:
-      - .env
+    # env_file:
+    #   - .env
     volumes:
       - .:/app/
     restart: "on-failure"
